@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Credivanza Colombia | Solicitud de Crédito</title>
+
+<meta name="description" content="Solicita tu crédito en Credivanza Colombia. Proceso digital, asesoría personalizada y envío directo por WhatsApp.">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1f2933;
+}
+
+header {
+    background: linear-gradient(135deg, #0f4c75, #3282b8);
+    color: #fff;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+header p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 1.2em;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+form {
+    background: #fff;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #0f4c75;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+input, select {
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 1em;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #3282b8;
+}
+
+button {
+    margin-top: 30px;
+    width: 100%;
+    padding: 16px;
+    font-size: 1.2em;
+    background: #25d366;
+    border: none;
+    color: white;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1ebe5d;
+}
+
+footer {
+    background: #111827;
+    color: #d1d5db;
+    padding: 40px 20px;
+    font-size: 0.9em;
+}
+
+footer p {
+    max-width: 1000px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Credivanza Colombia</h1>
+<p>Solicita tu crédito de forma digital. Diligencia el formulario y un asesor se comunicará contigo inmediatamente por WhatsApp.</p>
+</header>
+
+<section>
+<form id="creditoForm">
+
+<h2>Formulario de Solicitud de Crédito</h2>
+
+<div class="form-group">
+<input type="text" id="nombres" placeholder="Nombres" required>
+<input type="text" id="apellidos" placeholder="Apellidos" required>
+<input type="number" id="cedula" placeholder="Número de cédula" required>
+<input type="date" id="expedicion" placeholder="Fecha de expedición" required>
+<input type="date" id="nacimiento" placeholder="Fecha de nacimiento" required>
+</div>
+
+<h2>Ubicación</h2>
+<div class="form-group">
+<input type="text" id="departamento" placeholder="Departamento" required>
+<input type="text" id="ciudad" placeholder="Ciudad / Municipio" required>
+<input type="text" id="direccion" placeholder="Dirección completa" required>
+</div>
+
+<h2>Contacto</h2>
+<div class="form-group">
+<input type="tel" id="telefono1" placeholder="Teléfono principal" required>
+<input type="tel" id="telefono2" placeholder="Teléfono secundario (opcional)">
+</div>
+
+<h2>Información del crédito</h2>
+<div class="form-group">
+<input type="number" id="monto" placeholder="Monto solicitado" required>
+</div>
+
+<h2>Referencia personal</h2>
+<div class="form-group">
+<input type="text" id="refNombre" placeholder="Nombre de la referencia" required>
+<input type="number" id="refCedula" placeholder="Cédula de la referencia" required>
+<input type="tel" id="refTelefono" placeholder="Teléfono de la referencia" required>
+</div>
+
+<button type="submit">Enviar solicitud por WhatsApp</button>
+
+</form>
+</section>
+
+<footer>
+<p>
+<b>Aviso Legal:</b><br><br>
+Credivanza Colombia no es una entidad bancaria ni financiera vigilada por la Superintendencia Financiera de Colombia.
+Actúa como asesor y gestor de solicitudes crediticias. La aprobación de cualquier operación está sujeta al análisis
+del perfil del solicitante y a las condiciones definidas por las entidades correspondientes.<br><br>
+
+En cumplimiento de la Ley 1581 de 2012, el usuario autoriza el tratamiento de sus datos personales con fines
+informativos, comerciales y de contacto. Se promueve el uso responsable del crédito.<br><br>
+
+📧 credivanzacolombia@gmail.com | 📲 317 153 9914<br>
+© 2026 Credivanza Colombia
+</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/573171539914" target="_blank">💬</a>
+
+<script>
+document.getElementById("creditoForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let mensaje =
+`📄 Solicitud de Crédito – Credivanza Colombia
+
+👤 Datos personales
+Nombres: ${nombres.value}
+Apellidos: ${apellidos.value}
+Cédula: ${cedula.value}
+Expedición: ${expedicion.value}
+Nacimiento: ${nacimiento.value}
+
+📍 Ubicación
+Departamento: ${departamento.value}
+Ciudad: ${ciudad.value}
+Dirección: ${direccion.value}
+
+📞 Contacto
+Teléfono 1: ${telefono1.value}
+Teléfono 2: ${telefono2.value}
+
+💰 Monto solicitado
+$${monto.value}
+
+👥 Referencia personal
+Nombre: ${refNombre.value}
+Cédula: ${refCedula.value}
+Teléfono: ${refTelefono.value}
+`;
+
+    let url = "https://wa.me/573171539914?text=" + encodeURIComponent(mensaje);
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
